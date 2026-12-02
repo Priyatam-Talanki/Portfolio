@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="256" height="256" style="shape-rendering: crispEdges;">
+  <!-- Background Dark Gradient Grid -->
+  <rect width="64" height="64" fill="#0d1420" />
+  
+  <!-- Subtle Voxel Grid Background -->
+  <rect x="0" y="0" width="64" height="64" fill="#111a2a" />
+  <rect x="2" y="2" width="60" height="60" fill="#0c121e" />
+
+  <!-- Background Tree / Bokeh Blur Blocks -->
+  <rect x="4" y="6" width="10" height="20" fill="#1b301b" opacity="0.6"/>
+  <rect x="50" y="6" width="10" height="24" fill="#1a321a" opacity="0.5"/>
+  <rect x="8" y="16" width="8" height="12" fill="#2d4a2d" opacity="0.4"/>
+  <rect x="48" y="14" width="8" height="14" fill="#2d4a2d" opacity="0.4"/>
+
+  <!-- Character White Shirt (Crisp White with Collars) -->
+  <rect x="14" y="44" width="36" height="20" fill="#f0f3f8" />
+  <rect x="16" y="46" width="32" height="18" fill="#ffffff" />
+  <!-- Shirt Placket & Buttons -->
+  <rect x="31" y="46" width="2" height="18" fill="#e2e8f0" />
+  <rect x="31" y="48" width="2" height="2" fill="#cbd5e1" />
+  <rect x="31" y="54" width="2" height="2" fill="#cbd5e1" />
+  <rect x="31" y="60" width="2" height="2" fill="#cbd5e1" />
+  <!-- Small Brand Tag on Pocket -->
+  <rect x="38" y="52" width="6" height="6" fill="#f8fafc" />
+  <rect x="42" y="54" width="2" height="1" fill="#002b49" />
+  <rect x="42" y="55" width="2" height="1" fill="#c00000" />
+  <!-- Collar -->
+  <polygon points="26,44 31,48 24,48" fill="#e2e8f0" />
+  <polygon points="38,44 33,48 40,48" fill="#e2e8f0" />
+  <!-- Neck -->
+  <rect x="27" y="38" width="10" height="8" fill="#c58f62" />
+  <rect x="29" y="42" width="6" height="4" fill="#ab764b" />
+
+  <!-- Head Base (Warm Golden Tan Skin Tone) -->
+  <rect x="20" y="14" width="24" height="26" fill="#d99f70" />
+  <rect x="22" y="16" width="20" height="22" fill="#e0a97a" />
+  <rect x="20" y="34" width="24" height="6" fill="#cf9466" /> <!-- Jaw shadow -->
+
+  <!-- Ears -->
+  <rect x="18" y="24" width="2" height="8" fill="#cf9466" />
+  <rect x="44" y="24" width="2" height="8" fill="#cf9466" />
+
+  <!-- Hair (Neat Side-Parted Dark Hair) -->
+  <rect x="20" y="10" width="24" height="6" fill="#211713" />
+  <rect x="18" y="12" width="6" height="14" fill="#2b1f1a" />
+  <rect x="40" y="12" width="6" height="14" fill="#2b1f1a" />
+  <rect x="22" y="8" width="18" height="6" fill="#211713" />
+  <rect x="24" y="6" width="12" height="4" fill="#2c201a" />
+  <rect x="22" y="12" width="20" height="4" fill="#261b16" />
+
+  <!-- Eyebrows (Defined Dark Eyebrows) -->
+  <rect x="23" y="21" width="7" height="2" fill="#1f1612" />
+  <rect x="34" y="21" width="7" height="2" fill="#1f1612" />
+
+  <!-- Eyes (Warm Dark Brown with subtle white shine) -->
+  <rect x="24" y="24" width="5" height="4" fill="#ffffff" />
+  <rect x="25" y="24" width="3" height="4" fill="#301d14" />
+  <rect x="26" y="24" width="1" height="2" fill="#140a05" />
+  <rect x="27" y="24" width="1" height="1" fill="#ffffff" /> <!-- Glint -->
+
+  <rect x="35" y="24" width="5" height="4" fill="#ffffff" />
+  <rect x="36" y="24" width="3" height="4" fill="#301d14" />
+  <rect x="37" y="24" width="1" height="2" fill="#140a05" />
+  <rect x="38" y="24" width="1" height="1" fill="#ffffff" /> <!-- Glint -->
+
+  <!-- Nose -->
+  <rect x="30" y="27" width="4" height="4" fill="#cf9466" />
+  <rect x="30" y="30" width="4" height="1" fill="#b87f54" />
+
+  <!-- Neat Distinct Mustache -->
+  <rect x="27" y="32" width="10" height="2" fill="#211713" />
+  <rect x="26" y="33" width="12" height="1" fill="#1a120e" />
+  <rect x="28" y="31" width="3" height="1" fill="#2b1f1a" />
+  <rect x="33" y="31" width="3" height="1" fill="#2b1f1a" />
+
+  <!-- Subtle Confident Smile / Lips -->
+  <rect x="29" y="35" width="6" height="1" fill="#ad7255" />
+  <rect x="30" y="35" width="4" height="1" fill="#8f563d" />
+
+  <!-- Golden Voxel Pixel Border -->
+  <rect x="0" y="0" width="64" height="2" fill="#ffaa00" />
+  <rect x="0" y="62" width="64" height="2" fill="#ffaa00" />
+  <rect x="0" y="0" width="2" height="64" fill="#ffaa00" />
+  <rect x="62" y="0" width="2" height="64" fill="#ffaa00" />
+</svg>

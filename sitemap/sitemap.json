@@ -1,0 +1,127 @@
+{
+  "site": {
+    "title": "Priyatam Talanki | Creative Developer, Software Engineer & 3D Web Innovator",
+    "url": "https://talanki.in",
+    "studio": "https://webwright-studio.talanki.in",
+    "description": "Personal portfolio of Priyatam Talanki — Creative Developer, CS Engineering Student, and Founder of Webwright Studio.",
+    "author": "Priyatam Talanki",
+    "email": "talankipriyatam2006@gmail.com",
+    "lastUpdated": "2026-11-28"
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "anchor": "#hero",
+      "morph": 0,
+      "sculpture": "3D PT Monogram",
+      "name": "Hero",
+      "description": "Kinetic split-character typography, role ticker, live IST clock, and 3D PT particle monogram",
+      "priority": 1.0,
+      "changefreq": "weekly"
+    },
+    {
+      "id": "about",
+      "anchor": "#about",
+      "morph": 1,
+      "sculpture": "Fibonacci Sphere",
+      "name": "About",
+      "description": "Scroll-illuminated statement, interactive 3D flip portrait card, and four engineering pillars",
+      "priority": 0.9,
+      "changefreq": "monthly"
+    },
+    {
+      "id": "skills",
+      "anchor": "#skills",
+      "morph": 2,
+      "sculpture": "Wireframe Lattice Cube",
+      "name": "Toolkit",
+      "description": "Creative & 3D, Engineering, and Tools & Systems capabilities",
+      "priority": 0.85,
+      "changefreq": "monthly"
+    },
+    {
+      "id": "work",
+      "anchor": "#work",
+      "aliases": ["#projects"],
+      "name": "Selected Work",
+      "description": "Three flagship builds paired with dedicated 3D particle sculptures",
+      "priority": 0.95,
+      "changefreq": "weekly",
+      "items": [
+        {
+          "id": "legal-demystifier",
+          "anchor": "#legal-demystifier",
+          "morph": 3,
+          "sculpture": "Document Pages",
+          "title": "Legal Demystifier",
+          "category": "AI · Legal Tech",
+          "technologies": ["React", "TypeScript", "NLP / AI", "Node.js", "Tailwind CSS"]
+        },
+        {
+          "id": "webwright-studio",
+          "anchor": "#webwright-studio",
+          "morph": 4,
+          "sculpture": "Stepped Tower",
+          "title": "Webwright Studio",
+          "category": "Freelance Studio · Web",
+          "url": "https://webwright-studio.talanki.in",
+          "technologies": ["React", "Vite", "Motion Design", "Tailwind CSS"]
+        },
+        {
+          "id": "swaplyone",
+          "anchor": "#swaplyone",
+          "morph": 5,
+          "sculpture": "Interlocked Rings",
+          "title": "Swaplyone",
+          "category": "Full-Stack · Skill Exchange",
+          "technologies": ["React", "Node.js", "Express", "Database", "Tailwind CSS"]
+        }
+      ]
+    },
+    {
+      "id": "interests",
+      "anchor": "#interests",
+      "morph": 6,
+      "sculpture": "3D Terrain Field",
+      "name": "Fields of Interest",
+      "description": "Technology & Computing, Creative Development, and Engineering & Aviation",
+      "priority": 0.75,
+      "changefreq": "monthly"
+    },
+    {
+      "id": "journey",
+      "anchor": "#journey",
+      "aliases": ["#education"],
+      "morph": 7,
+      "sculpture": "Double Helix",
+      "name": "Journey",
+      "description": "Webwright Studio founder & B.Tech Computer Science and Engineering timeline",
+      "priority": 0.8,
+      "changefreq": "monthly"
+    },
+    {
+      "id": "contact",
+      "anchor": "#contact",
+      "morph": 8,
+      "sculpture": "Spiral Galaxy",
+      "name": "Contact",
+      "description": "One-click email copy, social links, and direct mail composer",
+      "priority": 0.9,
+      "changefreq": "weekly"
+    }
+  ],
+  "assets": {
+    "photo": "/assets/priyatam.jpg",
+    "avatar": "/assets/priyatam-pixel.svg",
+    "sitemapXml": "/sitemap.xml",
+    "sitemapHtml": "/sitemap.html",
+    "robotsTxt": "/robots.txt"
+  },
+  "socials": {
+    "whatsapp": "https://wa.me/918977442978",
+    "github": "https://github.com/priyatam-talanki",
+    "linkedin": "https://linkedin.com/in/priyatam-talanki",
+    "studio": "https://webwright-studio.talanki.in",
+    "email": "talankipriyatam2006@gmail.com"
+  }
+}
